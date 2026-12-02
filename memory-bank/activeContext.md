@@ -2,14 +2,21 @@
 
 ## Dernière modification (2 décembre 2026)
 
-**Refonte visuelle sobre, parcours 2026 et compétences élargies.** Nouvelle
-charte : fond blanc, texte noir, ambiances pastel `#E8F0FA` / `#F7F9F2`
-réservées aux fonds, actions vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`)
-et bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`). Filet épais en haut de
-chaque carte (teinte plus foncée que l'ambiance) et `border-radius: 30px` dans
-les coins opposés ; toutes les décorations carrées sont supprimées ; thème clair
-par défaut, thème sombre optionnel. Parcours ramené à **10 étapes** (FR + NL) et
-page Compétences portée à **28 entrées** avec **filtre par domaine**.
+## Dernière modification (2 décembre 2026)
+
+**Refonte visuelle sobre, parcours 2026, compétences élargies, puis correctifs
+« contexte chromatique ».** Charte : fond blanc, texte noir, ambiances pastel
+`#E8F0FA` / `#F7F9F2` réservées aux fonds. Chaque section porte une seule
+famille de couleurs (`section--bleu` ou `section--vert`) : cartes, boutons,
+badges, filets et survols en découlent, sans jamais mélanger. Filets de cartes
+`#3975BA` (bleu) / `#A1B784` (vert), arrondi 30 px dans les coins inférieurs.
+Boutons et menu en pastilles sans bordure (`50px`, `5px 20px`), menu actif bleu,
+hero d'accueil centré, plus aucune bordure noire, survols sans déformation.
+Frise du parcours en cercles numérotés 01-10. Parcours à **10 étapes** (FR + NL),
+langues NL et IT en **C1**, page Compétences à **28 entrées** avec filtre par
+domaine. Nouveau diplôme `assets/img/diplome/diplome-page-01.webp` (date de
+naissance masquée) en couverture du « Titre officiel », résultats du jury
+accessibles par bouton.
 
 ## Dernière modification (21 octobre 2026)
 

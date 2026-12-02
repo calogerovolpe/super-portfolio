@@ -40,7 +40,7 @@
 }
 
 .nav-reduit:focus-visible ~ .site-sidebar .sidebar-bascule {
-  outline: 3px solid var(--jaune);
+  outline: 3px solid var(--vert);
   outline-offset: 3px;
 }
 
@@ -65,7 +65,7 @@
   flex: 0 0 auto;
   width: 2.8rem;
   height: 2.8rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-display);
   font-weight: 900;
@@ -145,7 +145,7 @@
 }
 
 .site-nav a[aria-current="page"] {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }
 
@@ -259,7 +259,7 @@
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-texte);
-  border-left: 5px solid var(--jaune);
+  border-left: 5px solid var(--vert);
   padding-left: 0.7rem;
   margin-bottom: 1.2rem;
 }
@@ -340,7 +340,7 @@
 .footer-nav a:hover {
   color: var(--texte);
   text-decoration: underline;
-  text-decoration-color: var(--jaune);
+  text-decoration-color: var(--vert);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -415,7 +415,7 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.7rem 0.9rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   border: 2px solid var(--noir);
   font-family: var(--font-mono);
@@ -453,9 +453,9 @@
 }
 
 .copy-email:hover {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
-  border-color: var(--jaune);
+  border-color: var(--vert);
 }
 
 .copy-email svg {
@@ -497,8 +497,8 @@
 }
 
 .lang-switch a.is-actif {
-  background: var(--jaune);
-  border-color: var(--jaune);
+  background: var(--vert);
+  border-color: var(--vert);
   color: var(--noir);
 }
 
@@ -515,7 +515,7 @@
   gap: 0.5rem 0.9rem;
   flex-wrap: wrap;
   padding: 0.3rem var(--gouttiere);
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   border-bottom: 2px solid var(--noir);
 }
@@ -551,7 +551,7 @@
 
 .bandeau-transparence-lien:hover {
   background: var(--noir);
-  color: var(--jaune);
+  color: var(--vert);
 }
 
 .bandeau-transparence-fermer {
@@ -573,7 +573,86 @@
 
 .bandeau-transparence-fermer:hover {
   background: var(--noir);
-  color: var(--jaune);
+  color: var(--vert);
 }
 
 
+
+/* ============================================================
+   Refonte 2026 - coquille : barre laterale, navigation, bandeaux
+   ============================================================ */
+
+.marque-sigle {
+  width: auto;
+  height: auto;
+  background: none;
+  color: var(--texte);
+  font-size: 1.15rem;
+}
+
+.site-nav a[aria-current="page"] {
+  background: var(--vert);
+  color: var(--noir);
+  border-color: var(--noir);
+}
+
+.lang-switch a.is-actif {
+  background: var(--vert);
+  border-color: var(--noir);
+  color: var(--noir);
+}
+
+.bandeau-transparence {
+  background: var(--ambiance-1);
+  color: var(--texte);
+  border-bottom: 1px solid var(--filet);
+}
+
+.bandeau-transparence-lien,
+.bandeau-transparence-fermer {
+  border: 1px solid var(--filet-fort);
+  color: var(--texte);
+}
+
+.bandeau-transparence-lien:hover,
+.bandeau-transparence-fermer:hover {
+  background: var(--vert);
+  color: var(--noir);
+  border-color: var(--noir);
+}
+
+.back-to-top {
+  background: var(--vert);
+  color: var(--noir);
+  border: 2px solid var(--noir);
+}
+
+.back-to-top:hover {
+  background: var(--vert-survol);
+}
+
+.copy-email:hover {
+  background: var(--vert);
+  color: var(--noir);
+  border-color: var(--noir);
+}
+
+.nav-fin {
+  gap: 1rem;
+  background: none;
+  border: 0;
+}
+
+.nav-fin-lien {
+  background: var(--ambiance-1);
+  border-top: var(--filet-epais) solid var(--filet-ambiance-1);
+  border-radius: 0 0 var(--rayon) var(--rayon);
+}
+
+.nav-fin-lien:hover {
+  background: var(--bleu);
+}
+
+.footer-nav a:hover {
+  text-decoration-color: var(--vert);
+}

@@ -7,8 +7,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  padding: 0.8rem 1.15rem;
-  background: var(--jaune);
+  padding: 0.75rem 1.15rem;
+  background: var(--vert);
   color: var(--noir);
   border: 2px solid var(--noir);
   font-family: var(--font-mono);
@@ -17,15 +17,35 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   cursor: pointer;
-  transition: background-color var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .btn:hover {
-  background: var(--noir);
-  color: var(--jaune);
-  border-color: var(--jaune);
-  transform: translateY(-2px);
+  background: var(--vert-survol);
+  border-color: var(--noir);
 }
+
+.btn:active {
+  background: var(--vert-actif);
+}
+
+.btn--principal {
+  background: var(--vert);
+  color: var(--noir);
+  border-color: var(--noir);
+}
+
+.btn--principal:hover { background: var(--vert-survol); }
+.btn--principal:active { background: var(--vert-actif); }
+
+.btn--secondaire {
+  background: var(--bleu);
+  color: var(--noir);
+  border-color: var(--noir);
+}
+
+.btn--secondaire:hover { background: var(--bleu-survol); }
+.btn--secondaire:active { background: var(--bleu-actif); }
 
 .btn--contour {
   background: transparent;
@@ -34,35 +54,14 @@
 }
 
 .btn--contour:hover {
-  background: var(--texte);
-  color: var(--fond);
-  border-color: var(--texte);
-}
-
-.btn--noir {
-  background: var(--noir);
-  color: var(--blanc);
-  border-color: var(--noir);
-}
-
-.btn--noir:hover {
-  background: var(--blanc);
+  background: var(--ambiance-1);
   color: var(--noir);
   border-color: var(--noir);
 }
 
-.btn--blanc {
-  background: var(--blanc);
-  color: var(--noir);
-  border-color: var(--noir);
+.btn--contour:active {
+  background: var(--filet-ambiance-1);
 }
-
-.btn--blanc:hover {
-  background: var(--noir);
-  color: var(--blanc);
-  border-color: var(--noir);
-}
-
 
 /* ---------- Visionneuse (lightbox) ---------- */
 
@@ -96,7 +95,7 @@
   max-height: 90vh;
   padding: 0.8rem;
   background: var(--noir);
-  border: 2px solid var(--jaune);
+  border: 2px solid var(--vert);
 }
 
 .visionneuse-contenu {
@@ -138,7 +137,7 @@
   place-items: center;
   width: 2.4rem;
   height: 2.4rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   border: 2px solid var(--noir);
   font-family: var(--font-mono);
@@ -175,7 +174,7 @@ body.visionneuse-ouverte {
   flex: 0 0 auto;
   width: 0.45rem;
   height: 0.45rem;
-  background: var(--jaune);
+  background: var(--vert);
 }
 
 .carte-projet:hover .etiquette-humain,

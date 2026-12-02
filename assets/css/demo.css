@@ -65,7 +65,7 @@
 }
 
 .demo-onglet[aria-selected="true"] {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }
 
@@ -167,14 +167,14 @@
 }
 
 .demo-produit:hover {
-  border-color: var(--jaune);
+  border-color: var(--vert);
   transform: translateY(-3px);
 }
 
 .demo-produit-visuel {
   position: relative;
   aspect-ratio: 1;
-  background: var(--jaune);
+  background: var(--vert);
 }
 
 .demo-produit-visuel::before,
@@ -254,7 +254,7 @@
 .demo-markdown blockquote {
   margin: 0.8rem 0;
   padding: 0.5rem 0.8rem;
-  border-left: 4px solid var(--jaune);
+  border-left: 4px solid var(--vert);
   background: var(--surface);
   font-style: italic;
   color: var(--texte-doux);
@@ -275,7 +275,7 @@
 }
 
 .demo-markdown th {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.66rem;
@@ -358,7 +358,7 @@
   align-items: center;
   justify-content: center;
   padding: 0.8rem 1.15rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   border: 2px solid var(--noir);
   font-family: var(--font-mono);
@@ -372,7 +372,7 @@
 
 .demo-bouton-maison:hover {
   background: var(--noir);
-  color: var(--jaune);
+  color: var(--vert);
   transform: translateY(-2px);
 }
 
@@ -441,7 +441,7 @@
 }
 
 .demo-don-segment input:checked + span {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }
 
@@ -477,13 +477,13 @@
 }
 
 .demo-don-montant input:checked + span {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
-  border-color: var(--jaune);
+  border-color: var(--vert);
 }
 
 .demo-don-montant:hover span {
-  border-color: var(--jaune);
+  border-color: var(--vert);
 }
 
 .demo-don-autre {
@@ -548,7 +548,7 @@
 .demo-grille-outils input[type="range"] {
   flex: 1 1 10rem;
   max-width: 20rem;
-  accent-color: var(--jaune);
+  accent-color: var(--vert);
   cursor: pointer;
 }
 
@@ -623,7 +623,7 @@
   flex: 0 0 auto;
   width: 1.7rem;
   height: 1.7rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-size: 0.62rem;
   font-weight: 900;
@@ -647,7 +647,7 @@
 }
 
 .demo-menu-nav a[aria-current="page"] {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }
 
@@ -776,7 +776,7 @@
 
 .demo-exemple-flex span {
   padding: 0.4rem 0.7rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.62rem;
@@ -788,7 +788,7 @@
   display: grid;
   place-items: center;
   min-height: 0;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.62rem;
@@ -814,7 +814,7 @@
   left: 0.6rem;
   width: 2rem;
   height: 2rem;
-  background: var(--jaune);
+  background: var(--vert);
 }
 
 .demo-exemple-pseudo::after {
@@ -835,7 +835,7 @@
 
 .demo-exemple-hover:hover {
   transform: translateY(-3px);
-  border-color: var(--jaune);
+  border-color: var(--vert);
 }
 
 .demo-exemple-hover span {
@@ -857,7 +857,7 @@
   place-items: center;
   width: 2rem;
   height: 2rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.6rem;
@@ -889,7 +889,7 @@
   display: grid;
   place-items: center;
   aspect-ratio: 1;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -930,7 +930,7 @@
 }
 
 .outil-texte a {
-  border-bottom: 2px solid var(--jaune);
+  border-bottom: 2px solid var(--vert);
 }
 
 .outil-tete {
@@ -950,7 +950,7 @@
   flex: 0 0 auto;
   width: 2.8rem;
   height: 2.8rem;
-  background: var(--jaune);
+  background: var(--vert);
 }
 
 .outil-logo--double {

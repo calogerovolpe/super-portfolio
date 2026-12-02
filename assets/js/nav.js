@@ -49,7 +49,7 @@
     var barre = document.querySelector('.site-sidebar');
     if (!barre) { return; }
     var racine = document.documentElement;
-    var mode = racine.getAttribute('data-theme') === 'clair' ? 'clair' : 'sombre';
+    var mode = racine.getAttribute('data-theme') === 'sombre' ? 'sombre' : 'clair';
     var bouton = document.createElement('button');
     bouton.type = 'button';
     bouton.className = 'theme-toggle';
@@ -62,13 +62,13 @@
       bouton.setAttribute('aria-label', clair ?
         t('Passer au thème sombre', 'Schakel naar donker thema') :
         t('Passer au thème clair', 'Schakel naar licht thema'));
-      bouton.setAttribute('aria-pressed', clair ? 'true' : 'false');
+      bouton.setAttribute('aria-pressed', clair ? 'false' : 'true');
     }
 
     bouton.addEventListener('click', function () {
       mode = mode === 'clair' ? 'sombre' : 'clair';
-      if (mode === 'clair') {
-        racine.setAttribute('data-theme', 'clair');
+      if (mode === 'sombre') {
+        racine.setAttribute('data-theme', 'sombre');
       } else {
         racine.removeAttribute('data-theme');
       }

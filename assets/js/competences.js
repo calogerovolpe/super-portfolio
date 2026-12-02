@@ -67,9 +67,51 @@
     });
   }
 
+  /* --- Filtre par domaine (page Competences) --- */
+  var NL = (document.documentElement.lang || '').toLowerCase().indexOf('nl') === 0;
+
+  function initialiserFiltresLogiciels() {
+    var barre = document.querySelector('[data-filtres-logiciels]');
+    if (!barre) { return; }
+    var boutons = barre.querySelectorAll('[data-domaine]');
+    var compteur = barre.querySelector('.galerie-compteur');
+    var cartes = document.querySelectorAll('.competences .carte-competence[data-domaines]');
+
+    function afficherCompteur(visibles) {
+      if (!compteur) { return; }
+      if (NL) {
+        compteur.textContent = visibles + (visibles === 1 ? ' tool getoond' : ' tools getoond');
+      } else {
+        compteur.textContent = visibles + (visibles === 1 ? ' outil affiché' : ' outils affichés');
+      }
+    }
+
+    function appliquer(domaine) {
+      var visibles = 0;
+      chaque(cartes, function (carte) {
+        var domaines = (carte.getAttribute('data-domaines') || '').split(/\s+/);
+        var montre = domaine === 'tout' || domaines.indexOf(domaine) !== -1;
+        carte.hidden = !montre;
+        if (montre) { visibles++; }
+      });
+      chaque(boutons, function (bouton) {
+        bouton.setAttribute('aria-pressed', bouton.getAttribute('data-domaine') === domaine ? 'true' : 'false');
+      });
+      afficherCompteur(visibles);
+    }
+
+    chaque(boutons, function (bouton) {
+      bouton.addEventListener('click', function () {
+        appliquer(bouton.getAttribute('data-domaine'));
+      });
+    });
+
+    appliquer('tout');
+  }
   function initialiser() {
     initialiserAccordeons();
     initialiserOnglets();
+    initialiserFiltresLogiciels();
   }
 
   if (document.readyState === 'loading') {

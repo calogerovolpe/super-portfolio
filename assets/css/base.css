@@ -80,12 +80,12 @@ ol {
 }
 
 ::selection {
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }
 
 :focus-visible {
-  outline: 3px solid var(--jaune);
+  outline: 3px solid var(--vert);
   outline-offset: 3px;
 }
 
@@ -107,7 +107,7 @@ ol {
   left: 0.75rem;
   z-index: 200;
   padding: 0.7rem 1rem;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.8rem;
@@ -157,7 +157,7 @@ ol {
   top: 0.55em;
   width: 0.45rem;
   height: 0.45rem;
-  background: var(--jaune);
+  background: var(--vert);
 }
 
 .texte-legal h2 {

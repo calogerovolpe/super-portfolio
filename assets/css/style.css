@@ -1,8 +1,9 @@
 /* ============================================================
    Super-portfolio — Volpe Calogero
    Point d'entrée de la feuille de style
-   Identité : jaune #FFD500 / noir #0B0B0B / blanc #FFFFFF
-   Formes : carrés et rectangles uniquement
+   Identité : blanc #FFFFFF / noir #0B0B0B / ambiances #E8F0FA et #F7F9F2
+   Actions : vert #C4D6B0 / bleu #C3D8EC
+   Formes : filet épais en haut, arrondi 30 en bas, aucune décoration
    ============================================================ */
 
 @import url("tokens.css");

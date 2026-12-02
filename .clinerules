@@ -7,15 +7,23 @@
 
 ## Identité visuelle (non négociable)
 
-- Trois couleurs uniquement : jaune `#FFD500`, noir `#0B0B0B`, blanc `#FFFFFF`.
-  La hiérarchie se fait par opacité du noir ou du blanc, jamais par l'ajout d'une
-  quatrième teinte.
-- Formes exclusivement carrées ou rectangulaires. Interdiction des cercles,
-  ellipses, triangles, arrondis (`border-radius` > 0) et formes organiques.
-- Les carrés et rectangles peuvent se superposer, se décaler, se chevaucher.
+- Fond blanc `#FFFFFF`, texte noir `#0B0B0B`. Deux ambiances pastel, `#E8F0FA`
+  (bleu) et `#F7F9F2` (vert), servent uniquement de fonds de cartes, de bandeaux
+  et de blocs ; elles ne dominent jamais et ne portent jamais de texte blanc.
+- Deux couleurs d'action : vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`)
+  pour l'action principale, bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`)
+  pour l'action secondaire. Le survol et l'état actif foncent, jamais l'inverse.
+- Boutons : texte noir, bordure noire de 2 px, aucun arrondi.
+- Filets : un seul filet épais par cadre, toujours en haut, dans une teinte plus
+  foncée que le fond de la carte. `border-radius: 30px` uniquement dans les coins
+  opposés (en bas). Jamais d'arrondi sous le filet. Dans une même section, toutes
+  les cartes portent le filet du même côté.
+- Aucune décoration géométrique gratuite : pas de carrés décoratifs, pas de
+  cercles, pas de dégradés, pas d'ombres. Sobriété et vide assumés.
 - Typographie : Archivo (titres), Space Mono (labels et métadonnées), police
   système pour le corps.
-- Ambiance : éditoriale, graphique, contrastée, mémorable.
+- Thème clair par défaut ; thème sombre optionnel (noir neutre, pastels désaturés).
+- Ambiance : éditoriale, minimaliste, calme, lisible.
 
 ## Structure technique
 

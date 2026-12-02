@@ -1,24 +1,41 @@
 /* Tokens — couleurs, thèmes, typographie, dimensions */
 
-/* ---------- Tokens ---------- */
+/* ---------- Jetons ---------- */
 
 :root {
-  --jaune: #FFD500;
+  /* Fond blanc et texte noir : le site est clair par défaut */
   --noir: #0B0B0B;
   --blanc: #FFFFFF;
 
-  --fond: var(--noir);
-  --texte: var(--blanc);
-  --texte-doux: rgba(255, 255, 255, 0.68);
-  --filet: rgba(255, 255, 255, 0.16);
-  --filet-fort: rgba(255, 255, 255, 0.34);
-  --surface: rgba(255, 255, 255, 0.06);
-  --surface-forte: rgba(255, 255, 255, 0.12);
-  --forme-contraste: var(--blanc);
+  --fond: var(--blanc);
+  --texte: var(--noir);
+  --texte-doux: rgba(11, 11, 11, 0.68);
+  --filet: rgba(11, 11, 11, 0.14);
+  --filet-fort: rgba(11, 11, 11, 0.34);
+  --surface: rgba(11, 11, 11, 0.04);
+  --surface-forte: rgba(11, 11, 11, 0.08);
+  --forme-contraste: var(--noir);
 
-  --accent: var(--jaune);
+  /* Ambiances : pastels de remplissage, jamais dominants */
+  --ambiance-1: #E8F0FA;
+  --ambiance-2: #F7F9F2;
+  --filet-ambiance-1: #A9C0D8;
+  --filet-ambiance-2: #B9C6A2;
+
+  /* Actions : le survol fonce, l'état actif fonce encore */
+  --vert: #C4D6B0;
+  --vert-survol: #B2C79B;
+  --vert-actif: #9EB686;
+  --bleu: #C3D8EC;
+  --bleu-survol: #AFC9E2;
+  --bleu-actif: #9BB9D6;
+
+  --accent: var(--vert);
   --sur-accent: var(--noir);
-  --accent-texte: var(--jaune);
+  --accent-texte: var(--noir);
+
+  --rayon: 30px;
+  --filet-epais: 5px;
 
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Space Mono", ui-monospace, "Cascadia Mono", monospace;
@@ -32,16 +49,21 @@
   --transition: 180ms ease;
 }
 
-[data-theme="clair"] {
-  --fond: var(--blanc);
-  --texte: var(--noir);
-  --texte-doux: rgba(11, 11, 11, 0.68);
-  --filet: rgba(11, 11, 11, 0.16);
-  --filet-fort: rgba(11, 11, 11, 0.34);
-  --surface: rgba(11, 11, 11, 0.05);
-  --surface-forte: rgba(11, 11, 11, 0.09);
-  --forme-contraste: var(--noir);
-  --accent-texte: var(--noir);
+/* Thème sombre optionnel : noir neutre, pastels désaturés */
+[data-theme="sombre"] {
+  --fond: #0B0B0B;
+  --texte: #FFFFFF;
+  --texte-doux: rgba(255, 255, 255, 0.68);
+  --filet: rgba(255, 255, 255, 0.16);
+  --filet-fort: rgba(255, 255, 255, 0.34);
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-forte: rgba(255, 255, 255, 0.12);
+  --forme-contraste: var(--blanc);
+
+  --ambiance-1: #16202B;
+  --ambiance-2: #1A2018;
+  --filet-ambiance-1: #3A4E63;
+  --filet-ambiance-2: #3C4A34;
+
+  --accent-texte: var(--blanc);
 }
-
-

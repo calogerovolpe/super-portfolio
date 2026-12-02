@@ -23,12 +23,16 @@ Site statique, publié sur GitHub Pages.
 
 ## Identité visuelle
 
-- **Trois couleurs uniquement** : jaune `#FFD500`, noir `#0B0B0B`, blanc `#FFFFFF`.
-  La hiérarchie passe par l'opacité du noir ou du blanc, jamais par une quatrième teinte.
-- **Formes** : exclusivement des carrés et des rectangles — aucun cercle, triangle
-  ni arrondi (`border-radius: 0`). Les carrés peuvent se superposer.
+- **Fond blanc, texte noir** : `#FFFFFF` et `#0B0B0B`. Deux ambiances pastel,
+  `#E8F0FA` et `#F7F9F2`, servent uniquement de fonds de cartes et de bandeaux.
+- **Actions** : vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`) pour l'action
+  principale, bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`) pour l'action
+  secondaire ; texte noir sur les boutons.
+- **Filets** : un filet épais en haut de chaque carte, teinte plus foncée que le
+  fond, et un arrondi de 30 px dans les coins opposés (en bas).
+- **Sobriété** : aucune décoration géométrique, aucun dégradé, aucune ombre.
 - **Typographies** : Archivo (titres), Space Mono (métadonnées), système (corps).
-- **Ton** : éditorial, graphique, contrasté, mémorable.
+- **Ton** : éditorial, minimaliste, calme.
 
 ## Projets
 

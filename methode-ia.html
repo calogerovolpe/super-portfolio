@@ -15,11 +15,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Volpe Calogero — design graphique et communication web">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem('theme');if(t==='clair'){document.documentElement.setAttribute('data-theme','clair')}document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+<script>try{var t=localStorage.getItem('theme');if(t==='sombre'){document.documentElement.setAttribute('data-theme','sombre')}document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<meta name="theme-color" content="#0B0B0B">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -166,14 +166,14 @@
       <div class="ia-exemple-tete"><h3 class="ia-exemple-titre">Corriger du CSS</h3><span class="ia-exemple-label">style.css</span></div>
       <p class="ia-exemple-texte">J'écris mon CSS à la main. Quand une règle bloque, je montre le bloc à l'IA et je lui demande de repérer l'erreur de syntaxe — pas de réécrire le design.</p>
       <pre class="ia-code"><code>:root {
-  --jaune #FFD500;   /* il manque les deux-points */
+  --vert #C4D6B0;   /* il manque les deux-points */
 }
 .cta {
   display grid;      /* il manque les deux-points */
 }
 
 /* Correction proposée */
---jaune: #FFD500;
+--vert: #C4D6B0;
 display: grid;</code></pre>
       <p class="ia-exemple-texte">Contrôle : je compare la correction à mon intention, je relis la règle et je valide. Le choix du design reste le mien.</p>
     </article>
@@ -260,8 +260,8 @@ print(doc[0].get_text())</code></pre>
       <p class="cta-texte">Je détaille volontiers mes choix, mes outils et mes contrôles.</p>
     </div>
     <div class="cta-actions">
-      <a class="btn btn--noir" href="contact.html">Me contacter</a>
-      <a class="btn btn--blanc" href="portfolio.html">Voir les projets</a>
+      <a class="btn btn--principal" href="contact.html">Me contacter</a>
+      <a class="btn btn--secondaire" href="portfolio.html">Voir les projets</a>
     </div>
   </div>
 </section>

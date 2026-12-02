@@ -1,5 +1,16 @@
 # Active context
 
+## Dernière modification (2 décembre 2026)
+
+**Refonte visuelle sobre, parcours 2026 et compétences élargies.** Nouvelle
+charte : fond blanc, texte noir, ambiances pastel `#E8F0FA` / `#F7F9F2`
+réservées aux fonds, actions vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`)
+et bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`). Filet épais en haut de
+chaque carte (teinte plus foncée que l'ambiance) et `border-radius: 30px` dans
+les coins opposés ; toutes les décorations carrées sont supprimées ; thème clair
+par défaut, thème sombre optionnel. Parcours ramené à **10 étapes** (FR + NL) et
+page Compétences portée à **28 entrées** avec **filtre par domaine**.
+
 ## Dernière modification (21 octobre 2026)
 
 **Transparence IA rééquilibrée vers le 100 % humain.** `methode-ia.html` s'ouvre désormais sur « Ce que je fais moi-même, à 100 % » (identité visuelle, couleurs, formes, dessins, polices, logos, retouches photo, tous les projets) ; « Ce que je délègue à l'IA » (code hors HTML/CSS + traduction) passe au second plan. Bandeau plus discret avec le texte « Transparence avec l'IA : quand je l'utilise ? » sur les 15 pages FR. Étiquette `.etiquette-humain` « Créé par humain » sur les 7 cartes projets de `portfolio.html` et mention globale en tête de `photographie.html`.

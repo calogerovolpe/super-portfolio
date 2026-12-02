@@ -573,3 +573,40 @@
   Playwright mobile/desktop/NL : zoom OK, cibles 44 px, polices ≥ 10 px,
   0 débordement, console vide.
 
+### 2026-12-02 — Jalons 13, 14 et 14B — Refonte sobre, parcours 2026, compétences élargies
+
+- **Nouvelle charte** : fond blanc, texte noir, ambiances `#E8F0FA` / `#F7F9F2`
+  réservées aux fonds, actions vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`)
+  et bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`). `tokens.css` réécrit ;
+  thème clair par défaut, thème sombre optionnel `[data-theme="sombre"]`.
+- 123 `var(--jaune)` renommés en `var(--vert)` dans les modules CSS ; `--jaune` supprimé.
+- **Cartes** : `border-top: 5px` d'une teinte plus foncée que l'ambiance +
+  `border-radius: 0 0 30px 30px` (`.carte-projet`, `.carte-competence`,
+  `.carte-livrable`, `.methode-etape`, `.stat`, `.chiffre`, `.cta`, `.dev-outil`,
+  `.doc-vedette`, `.preuve`, `.ia-etape`, `.nav-fin-lien`, `.qui-suis-je-photo`,
+  `.frise-entree--comm`). Les grilles `gap: 1px` passent à de vrais espacements.
+- **Décorations supprimées** : `hero-visuel`, `hero-calque`, `hero-carre`,
+  `hero-graphisme` (HTML + CSS), aplats de `carte-index`, `methode-num`,
+  `marque-sigle`, `competence-sigle`, `dev-outil-sigle`, `carte-livrable-numero`,
+  puces carrées, marqueurs de frise (trait de 2 px), séparateurs `■` du bandeau.
+- **Boutons** : `.btn--noir` → `.btn--principal` (vert), `.btn--blanc` →
+  `.btn--secondaire` (bleu), `.btn--contour` en filet fin ; survol et actif plus foncés.
+- **Thème** : script inline des 30 pages inversé, `theme-color` `#FFFFFF`, `nav.js` inversé.
+- **Parcours FR + NL** : 10 étapes. Retirés : Dessinateur projeteur, Technicien
+  adjoint, Faculté Saint-Louis, Retour en Belgique / Verhuizing. Ajoutés :
+  Conforama (juin-sept. 2026), Elior (mars 2025-mars 2026), freelance
+  (mai 2022-janv. 2025), Belle Pizza (2016-2022), cuisinier (2007-2016).
+  Compteurs 13 → 10.
+- **Compétences FR + NL** : 28 entrées (7 cartes historiques + 8 logiciels métier
+  + 13 outils web), `data-domaines`, filtre accessible (`galerie-barre`,
+  `aria-pressed`, compteur `aria-live`). `competences.js` gagne
+  `initialiserFiltresLogiciels()`. Compteurs 7 → 28.
+- **Règles** : `.clinerules` et `README.md` mis à jour (palette, filets, arrondis).
+- **Validation** : `node --check` OK sur 9 JS ; accolades CSS équilibrées ;
+  31 cartes et 28 `data-domaines` par page Compétences ; captures Chrome headless
+  1440 px (accueil, compétences, parcours).
+- **Reste à faire** : `docs/audit-charte-graphique.md` et les scripts
+  `verifier-jalon6.py` / `verifier-jalon8.py` interdisent encore tout
+  `border-radius` > 0 ; jalon 15 (migration `portfolio.calogero-volpe.eu`) reporté.
+
+

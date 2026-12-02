@@ -15,12 +15,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Volpe Calogero — grafisch ontwerp en webcommunicatie">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem('theme');if(t==='clair'){document.documentElement.setAttribute('data-theme','clair')}document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+<script>try{var t=localStorage.getItem('theme');if(t==='sombre'){document.documentElement.setAttribute('data-theme','sombre')}document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
 <script src="../assets/js/lang.js"></script>
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<meta name="theme-color" content="#0B0B0B">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@ if (window.tailwind) {
   tailwind.config = {
     prefix: 'tw-',
     corePlugins: { preflight: false },
-    theme: { extend: { colors: { jaune: '#FFD500', noir: '#0B0B0B' } } }
+    theme: { extend: { colors: { vert: '#C4D6B0', noir: '#0B0B0B' } } }
   };
 }
 </script>
@@ -168,7 +168,7 @@ if (window.tailwind) {
 }
 
 .demo-produit:hover {
-  border-color: var(--jaune);
+  border-color: var(--vert);
   transform: translateY(-3px);
 }</code></pre>
       </div>
@@ -287,12 +287,12 @@ if (window.tailwind) {
           </div>
           <div class="demo-comparaison-colonne">
             <span class="demo-comparaison-label">Tailwind</span>
-            <button type="button" class="tw-bg-jaune tw-text-noir tw-border-2 tw-border-noir tw-px-5 tw-py-3 tw-font-bold tw-uppercase tw-tracking-wider tw-text-xs hover:tw-bg-noir hover:tw-text-jaune">Kopen</button>
+            <button type="button" class="tw-bg-vert tw-text-noir tw-border-2 tw-border-noir tw-px-5 tw-py-3 tw-font-bold tw-uppercase tw-tracking-wider tw-text-xs hover:tw-bg-noir hover:tw-text-vert">Kopen</button>
           </div>
         </div>
       </div>
       <div class="demo-panneau" role="tabpanel" id="panneau-tw-code" aria-labelledby="onglet-tw-code">
-        <pre class="demo-code"><code>&lt;button class="tw-bg-jaune tw-text-noir
+        <pre class="demo-code"><code>&lt;button class="tw-bg-vert tw-text-noir
   tw-border-2 tw-border-noir tw-px-5 tw-py-3
   tw-font-bold tw-uppercase hover:tw-bg-noir"&gt;
   Kopen
@@ -461,7 +461,7 @@ if (window.tailwind) {
   aspect-ratio: 1;
   display: grid;
   place-items: center;
-  background: var(--jaune);
+  background: var(--vert);
   color: var(--noir);
 }</code></pre>
       </div>

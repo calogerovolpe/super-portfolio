@@ -634,3 +634,22 @@
 - **Regles** : `.clinerules` et `README.md` mises a jour.
 - **Validation** : `node --check` OK, accolades CSS equilibrees, captures Chrome
   headless 1440 px (accueil, competences, parcours).
+
+### 2026-12-02 — Finitions : mode sombre, onglets, portfolio, parcours
+
+- **Mode sombre** : `.hero-titre .surligne` repasse en `var(--texte)` (titre lisible) ;
+  `--carte-fond-survol` dedie au sombre (`#1E2A38` bleu, `#232A20` vert) et filets
+  eclaircis (`#5B7FA6`, `#8FA873`) ; `.carte-projet--vedette` separee de la regle de
+  survol (elle ne reste plus sur un fond actif).
+- **Onglets de la matrice** : `border-radius: 0`, sans bordure, couleur de contexte
+  (plus de vert fige par `demo.css`, qui ecrasait `pages.css`).
+- **Page Demo** : toutes les sections en `section--bleu`, `var(--vert)` residuels de
+  `demo.css` passes en `var(--carte-action)`.
+- **Portfolio** : vue « Grand » supprimee, `data-vue="moyenne"` par defaut,
+  `VUES = ['moyenne','liste']`.
+- **Competences** : texte et bouton du « Titre officiel » centres.
+- **Parcours** : numeros de frise retires (annees en repere) ; section « Experience »
+  (5 emplois) + nouvelle section « Formations » (4 entrees discretes) ; Bac Pro
+  dessinateur projeteur retire (FR + NL) ; sections renumerotees ; stats
+  `06 / 05 experiences / 04 formations / 04 metiers`.
+- Validation : `node --check`, accolades CSS, captures Chrome headless clair et sombre.

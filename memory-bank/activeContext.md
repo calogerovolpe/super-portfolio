@@ -12,7 +12,7 @@ badges, filets et survols en découlent, sans jamais mélanger. Filets de cartes
 `#3975BA` (bleu) / `#A1B784` (vert), arrondi 30 px dans les coins inférieurs.
 Boutons et menu en pastilles sans bordure (`50px`, `5px 20px`), menu actif bleu,
 hero d'accueil centré, plus aucune bordure noire, survols sans déformation.
-Frise du parcours en cercles numérotés 01-10. Parcours à **10 étapes** (FR + NL),
+Frise du parcours réduite aux **5 expériences** (années comme repère), formations regroupées dans une section dédiée (**4 formations**, Bac Pro retiré). Langues NL et IT en **C1**,
 langues NL et IT en **C1**, page Compétences à **28 entrées** avec filtre par
 domaine. Nouveau diplôme `assets/img/diplome/diplome-page-01.webp` (date de
 naissance masquée) en couverture du « Titre officiel », résultats du jury

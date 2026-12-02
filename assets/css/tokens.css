@@ -77,3 +77,21 @@
 
   --accent-texte: var(--blanc);
 }
+/* Mode sombre : cartes et survols */
+[data-theme="sombre"] {
+  --carte-fond: #16202B;
+  --carte-fond-survol: #1E2A38;
+  --carte-filet: #5B7FA6;
+}
+
+[data-theme="sombre"] .section--bleu {
+  --carte-fond: #16202B;
+  --carte-fond-survol: #1E2A38;
+  --carte-filet: #5B7FA6;
+}
+
+[data-theme="sombre"] .section--vert {
+  --carte-fond: #1A2018;
+  --carte-fond-survol: #232A20;
+  --carte-filet: #8FA873;
+}

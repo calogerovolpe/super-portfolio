@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var VUES = ['grande', 'moyenne', 'liste'];
+  var VUES = ['moyenne', 'liste'];
 
   function initialiser() {
     var grille = document.querySelector('.grille-projets--categories');
@@ -11,7 +11,7 @@
     if (!grille || !boutons.length) { return; }
 
     function appliquer(vue, memoriser) {
-      if (VUES.indexOf(vue) === -1) { vue = 'grande'; }
+      if (VUES.indexOf(vue) === -1) { vue = 'moyenne'; }
       grille.setAttribute('data-vue', vue);
       Array.prototype.forEach.call(boutons, function (bouton) {
         var actif = bouton.getAttribute('data-vue-choix') === vue;
@@ -30,7 +30,7 @@
 
     var memorisee = null;
     try { memorisee = localStorage.getItem('vue-projets'); } catch (e) {}
-    appliquer(memorisee || grille.getAttribute('data-vue') || 'grande', false);
+    appliquer(memorisee || grille.getAttribute('data-vue') || 'moyenne', false);
   }
 
   if (document.readyState === 'loading') {

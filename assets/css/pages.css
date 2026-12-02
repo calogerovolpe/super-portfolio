@@ -2603,3 +2603,81 @@
 .hero-titre .surligne {
   box-shadow: inset 0 -0.14em 0 var(--bleu);
 }
+
+/* Correctifs finaux : mode sombre, vedette, titre officiel */
+.hero-titre .surligne {
+  color: var(--texte);
+}
+
+.carte-projet--vedette {
+  background: var(--carte-fond);
+  color: var(--texte);
+  border-top-color: var(--carte-filet);
+}
+
+.carte-projet--vedette:hover {
+  background: var(--carte-fond-survol);
+  color: var(--texte);
+  border-top-color: var(--carte-filet);
+}
+
+.doc-vedette-texte {
+  text-align: center;
+}
+
+.doc-actions {
+  justify-content: center;
+}
+
+.stats--quatre {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Formations : liste discrete */
+.formations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.formation {
+  background: var(--carte-fond);
+  border: 0;
+  border-top: var(--filet-epais) solid var(--carte-filet);
+  border-radius: 0 0 var(--rayon) var(--rayon);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.formation-periode {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texte-doux);
+  margin-bottom: 0.5rem;
+}
+
+.formation-titre {
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.formation-structure {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texte-doux);
+  margin-bottom: 0.6rem;
+}
+
+.formation-texte {
+  color: var(--texte-doux);
+  font-size: 0.88rem;
+}
+
+.formation .actions-ligne {
+  margin-top: 0.9rem;
+}

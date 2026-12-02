@@ -157,10 +157,11 @@
   /* --- Page courante --- */
   function marquerPageCourante() {
     var fichier = window.location.pathname.split('/').pop() || 'index.html';
+    var accueil = fichier === '' || fichier === 'index.html';
     var liens = document.querySelectorAll('.site-nav a[href]');
     Array.prototype.forEach.call(liens, function (lien) {
       var cible = lien.getAttribute('href').split('#')[0];
-      if (cible === fichier) { lien.setAttribute('aria-current', 'page'); }
+      if (cible === fichier || ((cible === './' || cible === '../') && accueil)) { lien.setAttribute('aria-current', 'page'); }
     });
   }
 

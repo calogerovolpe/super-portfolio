@@ -610,3 +610,27 @@
   `border-radius` > 0 ; jalon 15 (migration `portfolio.calogero-volpe.eu`) reporté.
 
 
+
+### 2026-12-02 — Correctifs refonte 2 : contexte chromatique, pastilles, frise numerotee
+
+- **Sections monochromes** : `.section--bleu` / `.section--vert` posent
+  `--carte-fond`, `--carte-action(-survol/-actif)` et `--carte-filet`. Toutes les
+  cartes, boutons, badges et survols en decoulent ; plus aucun melange bleu/vert.
+- **Filets de cartes** : `#3975BA` (bleu) et `#A1B784` (vert), jamais noirs et
+  inchanges au survol.
+- **Menu** : actif en pastille bleue sans bordure, items inactifs blancs, survol
+  en pastille bleu clair ; theme et FR/NL alignes.
+- **Boutons** : pastilles `border-radius: 50px`, `padding: 5px 20px`, sans bordure.
+- **Hero d''accueil centre** : titre, intro, boutons et note ; plus d''animation laterale.
+- **Cartes projets** : survol limite au changement de fond (transforms supprimes).
+- **Bordures noires** supprimees des composants ; filets fins de structure conserves.
+- **Frise** : ligne et marqueurs retires, numeros 01-10 dans des cercles parfaits.
+- **Langues** : neerlandais et italien en C1 (FR + NL), bandeau NL aligne.
+- **Accueil** : liens `./` (FR) et `../` (NL), `nav.js` adapte.
+- **Diplome** : `docs/Diplome.pdf` converti en `assets/img/diplome/diplome-page-01.webp`
+  (1755x1242, date de naissance masquee) ; il devient la couverture du « Titre
+  officiel », les resultats du jury restant accessibles par bouton (FR + NL) et
+  depuis le parcours.
+- **Regles** : `.clinerules` et `README.md` mises a jour.
+- **Validation** : `node --check` OK, accolades CSS equilibrees, captures Chrome
+  headless 1440 px (accueil, competences, parcours).

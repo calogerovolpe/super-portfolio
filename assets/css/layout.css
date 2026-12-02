@@ -40,7 +40,7 @@
 }
 
 .nav-reduit:focus-visible ~ .site-sidebar .sidebar-bascule {
-  outline: 3px solid var(--vert);
+  outline: 3px solid var(--noir);
   outline-offset: 3px;
 }
 
@@ -65,7 +65,7 @@
   flex: 0 0 auto;
   width: 2.8rem;
   height: 2.8rem;
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
   font-family: var(--font-display);
   font-weight: 900;
@@ -133,7 +133,7 @@
   align-items: center;
   gap: 0.8rem;
   padding: 0.7rem 0.75rem;
-  border: 1px solid transparent;
+  border: 0;
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.95rem;
@@ -145,7 +145,7 @@
 }
 
 .site-nav a[aria-current="page"] {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
 }
 
@@ -259,7 +259,7 @@
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-texte);
-  border-left: 5px solid var(--vert);
+  border-left: 5px solid var(--carte-action);
   padding-left: 0.7rem;
   margin-bottom: 1.2rem;
 }
@@ -340,7 +340,7 @@
 .footer-nav a:hover {
   color: var(--texte);
   text-decoration: underline;
-  text-decoration-color: var(--vert);
+  text-decoration-color: var(--carte-action);
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
@@ -415,9 +415,9 @@
   align-items: center;
   gap: 0.4rem;
   padding: 0.7rem 0.9rem;
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border: 2px solid var(--noir);
+  border: 0;
   font-family: var(--font-mono);
   font-size: 0.68rem;
   font-weight: 700;
@@ -453,9 +453,9 @@
 }
 
 .copy-email:hover {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border-color: var(--vert);
+  border-color: var(--carte-action);
 }
 
 .copy-email svg {
@@ -497,8 +497,8 @@
 }
 
 .lang-switch a.is-actif {
-  background: var(--vert);
-  border-color: var(--vert);
+  background: var(--carte-action);
+  border-color: var(--carte-action);
   color: var(--noir);
 }
 
@@ -515,9 +515,9 @@
   gap: 0.5rem 0.9rem;
   flex-wrap: wrap;
   padding: 0.3rem var(--gouttiere);
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border-bottom: 2px solid var(--noir);
+  border-bottom: 0;
 }
 
 .bandeau-transparence[hidden] {
@@ -540,7 +540,7 @@
 .bandeau-transparence-lien {
   flex: 0 0 auto;
   padding: 0.3rem 0.55rem;
-  border: 2px solid var(--noir);
+  border: 0;
   font-family: var(--font-mono);
   font-size: 0.62rem;
   font-weight: 700;
@@ -551,7 +551,7 @@
 
 .bandeau-transparence-lien:hover {
   background: var(--noir);
-  color: var(--vert);
+  color: var(--carte-action);
 }
 
 .bandeau-transparence-fermer {
@@ -562,7 +562,7 @@
   height: 1.7rem;
   padding: 0;
   background: transparent;
-  border: 2px solid var(--noir);
+  border: 0;
   color: var(--noir);
   font-family: var(--font-mono);
   font-size: 0.9rem;
@@ -573,7 +573,7 @@
 
 .bandeau-transparence-fermer:hover {
   background: var(--noir);
-  color: var(--vert);
+  color: var(--carte-action);
 }
 
 
@@ -591,19 +591,19 @@
 }
 
 .site-nav a[aria-current="page"] {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border-color: var(--noir);
+  border-color: transparent;
 }
 
 .lang-switch a.is-actif {
-  background: var(--vert);
-  border-color: var(--noir);
+  background: var(--carte-action);
+  border-color: transparent;
   color: var(--noir);
 }
 
 .bandeau-transparence {
-  background: var(--ambiance-1);
+  background: var(--carte-fond);
   color: var(--texte);
   border-bottom: 1px solid var(--filet);
 }
@@ -616,15 +616,15 @@
 
 .bandeau-transparence-lien:hover,
 .bandeau-transparence-fermer:hover {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border-color: var(--noir);
+  border-color: transparent;
 }
 
 .back-to-top {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border: 2px solid var(--noir);
+  border: 0;
 }
 
 .back-to-top:hover {
@@ -632,9 +632,9 @@
 }
 
 .copy-email:hover {
-  background: var(--vert);
+  background: var(--carte-action);
   color: var(--noir);
-  border-color: var(--noir);
+  border-color: transparent;
 }
 
 .nav-fin {
@@ -644,8 +644,8 @@
 }
 
 .nav-fin-lien {
-  background: var(--ambiance-1);
-  border-top: var(--filet-epais) solid var(--filet-ambiance-1);
+  background: var(--carte-fond);
+  border-top: var(--filet-epais) solid var(--carte-filet);
   border-radius: 0 0 var(--rayon) var(--rayon);
 }
 
@@ -654,5 +654,101 @@
 }
 
 .footer-nav a:hover {
-  text-decoration-color: var(--vert);
+  text-decoration-color: var(--carte-action);
+}
+
+/* ---------- Refonte 2 : menu et controles en pastilles ---------- */
+
+.site-nav a {
+  border: 0;
+  border-radius: var(--rayon-pastille);
+  background: transparent;
+  padding: 5px 20px;
+}
+
+.site-nav a:hover {
+  background: var(--ambiance-1);
+}
+
+.site-nav a[aria-current="page"] {
+  background: var(--bleu);
+  color: var(--noir);
+  border: 0;
+}
+
+.sidebar-bascule,
+.theme-toggle,
+.lang-switch a {
+  border: 0;
+  border-radius: var(--rayon-pastille);
+  background: transparent;
+}
+
+.sidebar-bascule:hover,
+.theme-toggle:hover,
+.lang-switch a:hover {
+  background: var(--ambiance-1);
+}
+
+.lang-switch a.is-actif {
+  background: var(--bleu);
+  color: var(--noir);
+  border: 0;
+}
+
+.theme-toggle {
+  padding: 5px 20px;
+  justify-content: flex-start;
+}
+
+.lang-switch a {
+  padding: 5px 20px;
+}
+
+.nav-fin-lien {
+  background: var(--carte-fond);
+  border-top: var(--filet-epais) solid var(--carte-filet);
+  border-radius: 0 0 var(--rayon) var(--rayon);
+}
+
+.nav-fin-lien:hover {
+  background: var(--carte-fond-survol);
+}
+
+.copy-email,
+.back-to-top {
+  border: 0;
+  border-radius: var(--rayon-pastille);
+  background: var(--carte-action);
+  color: var(--noir);
+  padding: 5px 20px;
+}
+
+.copy-email {
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 5px;
+  margin-left: 0.4rem;
+}
+
+.copy-email:hover,
+.back-to-top:hover {
+  background: var(--carte-action-survol);
+}
+
+.bandeau-transparence {
+  border-bottom: 1px solid var(--filet);
+}
+
+.bandeau-transparence-lien,
+.bandeau-transparence-fermer {
+  border: 0;
+  border-radius: var(--rayon-pastille);
+  background: transparent;
+}
+
+.bandeau-transparence-lien:hover,
+.bandeau-transparence-fermer:hover {
+  background: var(--bleu);
+  color: var(--noir);
 }

@@ -34,8 +34,18 @@
   --sur-accent: var(--noir);
   --accent-texte: var(--noir);
 
+  --filet-carte-bleu: #3975BA;
+  --filet-carte-vert: #A1B784;
   --rayon: 30px;
+  --rayon-pastille: 50px;
   --filet-epais: 5px;
+
+  /* Contexte par defaut : famille bleue (menu, hero) */
+  --carte-fond: var(--ambiance-1);
+  --carte-action: var(--bleu);
+  --carte-action-survol: var(--bleu-survol);
+  --carte-action-actif: var(--bleu-actif);
+  --carte-filet: var(--filet-carte-bleu);
 
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Space Mono", ui-monospace, "Cascadia Mono", monospace;

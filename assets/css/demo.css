@@ -360,7 +360,7 @@
   padding: 0.8rem 1.15rem;
   background: var(--vert);
   color: var(--noir);
-  border: 2px solid var(--noir);
+  border: 0;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 700;

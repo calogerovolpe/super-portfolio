@@ -25,12 +25,13 @@ Site statique, publié sur GitHub Pages.
 
 - **Fond blanc, texte noir** : `#FFFFFF` et `#0B0B0B`. Deux ambiances pastel,
   `#E8F0FA` et `#F7F9F2`, servent uniquement de fonds de cartes et de bandeaux.
-- **Actions** : vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`) pour l'action
-  principale, bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`) pour l'action
-  secondaire ; texte noir sur les boutons.
-- **Filets** : un filet épais en haut de chaque carte, teinte plus foncée que le
-  fond, et un arrondi de 30 px dans les coins opposés (en bas).
-- **Sobriété** : aucune décoration géométrique, aucun dégradé, aucune ombre.
+- **Actions** : vert `#C4D6B0` et bleu `#C3D8EC`. Chaque section n'emploie
+  qu'une seule famille (bleu ou vert) pour ses cartes, boutons, badges et filets.
+- **Boutons** : pastilles sans bordure, `border-radius: 50px`, `padding: 5px 20px`.
+- **Filets** : un filet épais en haut de chaque carte — `#3975BA` (bleu) ou
+  `#A1B784` (vert), jamais noir — et un arrondi de 30 px dans les coins inférieurs.
+- **Sobriété** : aucune décoration, aucun dégradé, aucune ombre ; seules les
+  pastilles et les cercles numérotés de la frise sont ronds.
 - **Typographies** : Archivo (titres), Space Mono (métadonnées), système (corps).
 - **Ton** : éditorial, minimaliste, calme.
 

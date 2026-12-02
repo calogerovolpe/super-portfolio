@@ -13,15 +13,18 @@
 - Deux couleurs d'action : vert `#C4D6B0` (survol `#B2C79B`, actif `#9EB686`)
   pour l'action principale, bleu `#C3D8EC` (survol `#AFC9E2`, actif `#9BB9D6`)
   pour l'action secondaire. Le survol et l'état actif foncent, jamais l'inverse.
-- Boutons : texte noir, bordure noire de 2 px, aucun arrondi.
-- Filets : un seul filet épais par cadre, toujours en haut, dans une teinte plus
+- Boutons : pastilles sans aucune bordure, `border-radius: 50px`, `padding: 5px 20px`, texte noir. Ils prennent la couleur d'action de leur section.
+- Filets : plus aucune bordure noire sur les composants ; les filets fins gris de structure restent. Un seul filet épais par cadre, toujours en haut, dans une teinte plus
   foncée que le fond de la carte. `border-radius: 30px` uniquement dans les coins
   opposés (en bas). Jamais d'arrondi sous le filet. Dans une même section, toutes
   les cartes portent le filet du même côté.
-- Aucune décoration géométrique gratuite : pas de carrés décoratifs, pas de
-  cercles, pas de dégradés, pas d'ombres. Sobriété et vide assumés.
+- Aucune décoration gratuite : pas de carrés décoratifs, pas de dégradés, pas
+  d'ombres. Seules formes rondes autorisées : les pastilles (boutons, menu) et
+  les cercles numérotés de la frise du parcours.
 - Typographie : Archivo (titres), Space Mono (labels et métadonnées), police
   système pour le corps.
+- Filet épais des cartes : `#3975BA` dans une section bleue, `#A1B784` dans une section verte ; jamais noir, inchangé au survol.
+- Une section n'utilise qu'une seule famille de couleurs (bleu **ou** vert) : cartes, boutons, badges, filets et survols en découlent. Jamais de bleu sur du vert ni l'inverse.
 - Thème clair par défaut ; thème sombre optionnel (noir neutre, pastels désaturés).
 - Ambiance : éditoriale, minimaliste, calme, lisible.
 

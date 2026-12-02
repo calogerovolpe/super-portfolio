@@ -2681,3 +2681,27 @@
 .formation .actions-ligne {
   margin-top: 0.9rem;
 }
+
+/* Titre officiel : contenu centre horizontalement ET verticalement */
+.doc-vedette {
+  align-items: stretch;
+}
+
+.doc-vedette-texte {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.doc-vedette-texte p {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.doc-actions {
+  justify-content: center;
+  margin-top: 0.5rem;
+}
